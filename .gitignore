@@ -1,0 +1,6 @@
+# Course assets (not pushed)
+/applications/
+/applications-20230306.zip
+
+# macOS
+.DS_Store
