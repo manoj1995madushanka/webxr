@@ -1,4 +1,4 @@
-import * as THREE from './three.js-r132/build/three.module.js';
+import * as THREE from '../libs/three.js-r132/build/three.module.js';
 
 console.log("THREE", THREE);
 
@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const renderer = new THREE.WebGLRenderer({alpha: true});
     renderer.setSize(500,500);
     renderer.render(scene, camera);
-    
+
     const video = document.createElement("video");
     navigator.mediaDevices.getUserMedia({video: true}).then((stream) => {
         video.srcObject = stream;

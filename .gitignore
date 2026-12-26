@@ -4,3 +4,6 @@
 
 # macOS
 .DS_Store
+
+# Third-party libraries (not pushed)
+/libs/
